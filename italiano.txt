@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>イタリア語オンラインレッスン</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      line-height: 1.6;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+    header {
+      background: linear-gradient(to right, #009246, #ffffff, #CE2B37);
+      color: white;
+      text-align: center;
+      padding: 80px 20px 60px 20px;
+      animation: fadeIn 1.5s ease-in;
+    }
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 20px;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+    .btn {
+      background-color: #CE2B37;
+      color: white;
+      padding: 15px 30px;
+      font-size: 1.2rem;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+    }
+    .btn:hover {
+      background-color: #b02530;
+      transform: scale(1.05);
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    section h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2rem;
+      color: #009246;
+    }
+    .features, .pricing {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 20px;
+    }
+    .feature-box, .price-box {
+      flex: 1 1 200px;
+      background: #f9f9f9;
+      border-radius: 15px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .feature-box:hover, .price-box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 10px rgba(0,0,0,0.15);
+    }
+    .feature-box h3, .price-box h3 {
+      margin-bottom: 15px;
+      font-size: 1.2rem;
+    }
+    footer {
+      background: #009246;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    footer a {
+      color: #fff;
+      font-weight: bold;
+    }
+    form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    input, textarea {
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+      width: 100%;
+    }
+    input[type="submit"] {
+      background-color: #CE2B37;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-size: 1.1rem;
+      border-radius: 25px;
+      transition: background 0.3s, transform 0.2s;
+    }
+    input[type="submit"]:hover {
+      background-color: #b02530;
+      transform: scale(1.05);
+    }
+    @media(max-width:768px){
+      .features, .pricing {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+    @keyframes fadeIn {
+      from {opacity:0;}
+      to {opacity:1;}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header>
+    <h1>イタリア語をオンラインで学ぼう！🇮🇹</h1>
+    <p>楽しく、簡単に、あなたのペースでイタリア語を学べます。</p>
+    <a href="#contact" class="btn">今すぐ無料体験レッスンを予約！</a>
+  </header>
+
+  <!-- Features Section -->
+  <section>
+    <h2>レッスンの特徴</h2>
+    <div class="features">
+      <div class="feature-box">
+        <h3>🗣 会話中心</h3>
+        <p>最初から話せる！</p>
+      </div>
+      <div class="feature-box">
+        <h3>🎨 文化体験</h3>
+        <p>料理、音楽、アートも学べます</p>
+      </div>
+      <div class="feature-box">
+        <h3>⏰ フレキシブル</h3>
+        <p>自宅で好きな時間に学べます</p>
+      </div>
+      <div class="feature-box">
+        <h3>🎯 個別対応</h3>
+        <p>レベルと興味に合わせたレッスン</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section>
+    <h2>講師について</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">私は[TUO NOME]、イタリア出身のネイティブ講師です。日本人学習者向けに楽しく、実用的なイタリア語を教えます。</p>
+  </section>
+
+  <!-- Pricing Section -->
+  <section>
+    <h2>料金プラン</h2>
+    <div class="pricing">
+      <div class="price-box">
+        <h3>60分レッスン</h3>
+        <p>¥[importo]</p>
+      </div>
+      <div class="price-box">
+        <h3>5回パック</h3>
+        <p>¥[importo]</p>
+      </div>
+      <div class="price-box">
+        <h3>10回パック</h3>
+        <p>¥[importo]</p>
+      </div>
+    </div>
+    <p style="text-align:center; margin-top:20px;">🎁 日本人学生向け特別割引あり！</p>
+    <div style="text-align:center; margin-top:30px;">
+      <a href="#contact" class="btn">今すぐ予約！</a>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>お問い合わせ</h2>
+    <form action="mailto:[tuo indirizzo email]" method="post" enctype="text/plain">
+      <input type="text" name="name" placeholder="お名前" required>
+      <input type="email" name="email" placeholder="メールアドレス" required>
+      <textarea name="message" rows="5" placeholder="メッセージ" required></textarea>
+      <input type="submit" value="送信する">
+    </form>
+    <p style="text-align:center; font-weight:bold; margin-top:20px;">💬 「イタリア語を話せる自分」を今日から始めよう！</p>
+  </section>
+
+  <footer>
+    © 2025 [TUO NOME] - All Rights Reserved
+  </footer>
+
+</body>
+</html>
